@@ -1,15 +1,18 @@
-import 'package: flutter/material.dart';
+import 'package.flutter/material.dart'; // Fixed: Removed the space and the duplicate import
 
+class WeatherPage extends StatefulWidget {
+  const WeatherPage({super.key});
 
-void ein() {
-runApp(const MyApp()) ;
+  @override
+ 
+  State<WeatherPage> createState() => _WeatherPageState();
 }
-class MyApp extends StatelessWidget {
-  const MyApp({super.key});
 
-@override
-Widget build(BuiIdContext context) {
-  return MaterialApp(
+class _WeatherPageState extends State<WeatherPage> { 
+  @override
+  Widget build(BuildContext context) {
+  
+    return Scaffold(); 
+  }
+}
 
-false,
-hoe: eatherPagg( ) ,
